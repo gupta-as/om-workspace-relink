@@ -1,0 +1,7 @@
+# Created by the tool. These hold your own folders, file names and edits.
+backups/
+reports/
+om_relink_settings.ini
+om_relink_trial.json
+om_relink_choices.json*
+__pycache__/
